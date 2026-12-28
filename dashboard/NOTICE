@@ -1,0 +1,14 @@
+PokRaxx
+Copyright (C) 2027 Abdullah Al-Kharusi (عبدالله الخروصي)
+
+PokRaxx is a changed version of EZ PM2 GUI 1.16.1
+Copyright (C) Chandan Bhagat
+https://github.com/thechandanbhagat/ezpm2gui
+
+Changed since December 2026: the pages, the server parts, and everything about running on an Android phone.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+It comes WITHOUT ANY WARRANTY. The licence is in the file LICENSE.
+
+Fonts: IBM Plex Sans Arabic, Alexandria and JetBrains Mono, SIL Open Font License 1.1. Icons: Heroicons, MIT. The phone in 3D: three.js, MIT.

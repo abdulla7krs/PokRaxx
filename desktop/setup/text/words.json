@@ -1,0 +1,28 @@
+{
+ "ar": {
+  "other": "English", "by": "© 2027 عبدالله الخروصي، abdullahkrs.com",
+  "i_h": "ثبّت PokRaxx", "i_p": "يحوّل هاتفاً قديماً إلى سيرفر يعمل ليل نهار. التثبيت يأخذ أقل من دقيقة، ولا يحتاج إلى كلمة سر المدير.",
+  "u_h": "حدّث PokRaxx", "u_p": "على هذا الكمبيوتر نسخة سابقة. إعداداتك تبقى، والسيرفر على هاتفك لا يتأثر.",
+  "b_install": "ثبّت الآن", "b_update": "حدّث الآن", "o_desk": "أيقونة على سطح المكتب", "q_place": "غيّر المكان",
+  "w_h": "نثبّت PokRaxx", "v_h": "نحدّث PokRaxx", "s_0": "نجهّز المكان", "s_1": "ننسخ البرنامج", "s_2": "ننسخ ملفات السيرفر", "s_3": "نضيفه إلى ويندوز", "q_stop": "إلغاء",
+  "d_h": "PokRaxx جاهز", "d_p": "تجده في قائمة ابدأ وعلى سطح المكتب.", "d_q": "تجده في قائمة ابدأ.", "b_open": "افتح PokRaxx", "q_close": "إغلاق", "b_close": "إغلاق",
+  "e_h": "لم يكتمل التثبيت", "e_space": "المساحة في هذا القرص لا تكفي. يحتاج البرنامج إلى جيجابايت واحد فارغ.", "e_write": "لم يسمح ويندوز بالكتابة في هذا المكان. اختر مكاناً آخر.", "e_file": "هذا الملف ناقص أو تالف. نزّله من جديد.", "b_again": "حاول مرة أخرى",
+  "c_h": "PokRaxx مفتوح", "c_p": "نغلقه ثم نكمل. السيرفر على هاتفك يبقى يعمل.", "b_shut": "أغلقه وأكمل",
+  "x_h": "حذف PokRaxx", "x_p": "يُحذف البرنامج من هذا الكمبيوتر. السيرفر على هاتفك يبقى يعمل كما هو.", "x_o": "احذف الإعدادات والسجل أيضاً", "x_n": "لحذف السيرفر من الهاتف أيضاً، افتح PokRaxx أولاً واختر «حذف كامل».", "b_del": "احذفه", "q_no": "إلغاء",
+  "y_h": "نحذف PokRaxx", "y_1": "نحذف الملفات", "y_2": "نزيله من ويندوز",
+  "z_h": "حُذف PokRaxx", "z_p": "ومعه إعداداته وسجله.", "z_k": "إعداداتك محفوظة، وتجدها إذا ثبّتّه مرة ثانية.", "z_e": "بقيت ملفات يستخدمها ويندوز الآن. احذف المجلد بعد إعادة التشغيل."
+ },
+ "en": {
+  "other": "العربية", "by": "© 2027 Abdullah Al-Kharusi, abdullahkrs.com",
+  "i_h": "Install PokRaxx", "i_p": "It turns an old phone into a server that runs day and night. Installing takes less than a minute and needs no administrator password.",
+  "u_h": "Update PokRaxx", "u_p": "This computer has an earlier version. Your settings stay, and the server on your phone is not affected.",
+  "b_install": "Install", "b_update": "Update", "o_desk": "Icon on the desktop", "q_place": "Change folder",
+  "w_h": "Installing PokRaxx", "v_h": "Updating PokRaxx", "s_0": "Preparing the folder", "s_1": "Copying the program", "s_2": "Copying the server's files", "s_3": "Adding it to Windows", "q_stop": "Cancel",
+  "d_h": "PokRaxx is ready", "d_p": "You will find it in the Start menu and on the desktop.", "d_q": "You will find it in the Start menu.", "b_open": "Open PokRaxx", "q_close": "Close", "b_close": "Close",
+  "e_h": "Not installed yet", "e_space": "There is not enough space on this drive. The program needs 1 GB of free space.", "e_write": "Windows did not allow writing to this folder. Choose another one.", "e_file": "This file is incomplete or damaged. Download it again.", "b_again": "Try again",
+  "c_h": "PokRaxx is open", "c_p": "We close it, then go on. The server on your phone keeps running.", "b_shut": "Close it and go on",
+  "x_h": "Uninstall PokRaxx", "x_p": "The program is removed from this computer. The server on your phone keeps running as it is.", "x_o": "Delete the settings and the log too", "x_n": "To remove the server from the phone as well, open PokRaxx first and choose “Delete everything”.", "b_del": "Uninstall", "q_no": "Cancel",
+  "y_h": "Removing PokRaxx", "y_1": "Deleting the files", "y_2": "Taking it out of Windows",
+  "z_h": "PokRaxx is gone", "z_p": "Its settings and its log are gone too.", "z_k": "Your settings are kept, in case you install it again.", "z_e": "Windows is still using some files. Delete the folder after a restart."
+ }
+}

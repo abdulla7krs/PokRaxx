@@ -1,0 +1,11 @@
+PokRaxx
+Copyright (C) 2027 Abdullah Al-Kharusi (عبدالله الخروصي), https://abdullahkrs.com
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public
+License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+It comes WITHOUT ANY WARRANTY. The licence is in the file LICENSE.
+
+The folder dashboard is a changed version of EZ PM2 GUI 1.16.1, Copyright (C) Chandan Bhagat,
+https://github.com/thechandanbhagat/ezpm2gui, changed since December 2026.
+
+The other parts and their licences are listed in SOURCES.md.

@@ -1,0 +1,2 @@
+# pack.sh FOLDER: makes the filmed scenes in FOLDER (*.mkv) into AV1, ten bits, all colours, one key picture each
+cd "$1" && for s in enter hello plug work done off; do ffmpeg -y -loglevel error -i $s.mkv -vf "scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv444p10le" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libaom-av1 -crf 26 -b:v 0 -cpu-used 5 -row-mt 1 -tiles 2x1 -g 9999 -f ivf $s.ivf; done

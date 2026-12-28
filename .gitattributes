@@ -1,0 +1,12 @@
+* text=auto
+*.sh text eol=lf
+phone/** text eol=lf
+*.tgz binary
+*.bin binary
+*.ivf binary
+*.woff2 binary
+*.webp binary
+*.png binary
+phone/files/dashboard.tgz binary
+docs/** linguist-generated
+desktop/setup/made/** linguist-generated

@@ -1,0 +1,19 @@
+/* @group LogAnalysis : what an AI tool answered about a log */
+.analysis-text { line-height: 1.7; overflow-wrap: anywhere; min-width: 0; }
+.analysis-text :is(p, ul, ol, blockquote, pre, table) { margin: 0.75rem 0; }
+.analysis-text > div > :first-child { margin-top: 0; }
+.analysis-text > div > :last-child { margin-bottom: 0; }
+.analysis-text :is(h4, h5, h6) { font-size: 1rem; line-height: 1.5; margin: 1.25rem 0 0.4rem; }
+.analysis-text .analysis-heading-1 { font-size: 1.1875rem; }
+.analysis-text .analysis-heading-2 { font-size: 1.0625rem; }
+.analysis-text ul { list-style: disc; padding-inline-start: 1.4rem; }
+.analysis-text ol { list-style: decimal; padding-inline-start: 1.4rem; }
+.analysis-text li, .analysis-text li > p { margin: 0.25rem 0; }
+.analysis-text a { color: rgb(var(--c-accent)); text-decoration: underline; }
+.analysis-text blockquote { border-inline-start: 2px solid rgb(var(--c-line-strong)); padding-inline-start: 1rem; color: rgb(var(--c-muted)); }
+.analysis-text code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.9em; background: rgb(var(--c-page)); padding: 0.1rem 0.3rem; border-radius: 0.25rem; }
+.analysis-text pre { background: rgb(var(--c-term)); color: rgb(var(--c-term-ink)); border-radius: 0.5rem; padding: 0.75rem; overflow-x: auto; }
+.analysis-text pre code { background: none; padding: 0; white-space: pre; }
+.analysis-text table { border-collapse: collapse; width: 100%; }
+.analysis-text :is(th, td) { border: 1px solid rgb(var(--c-line)); padding: 0.5rem; vertical-align: top; text-align: start; }
+.analysis-text hr { border: 0; border-top: 1px solid rgb(var(--c-line)); margin: 1rem 0; }

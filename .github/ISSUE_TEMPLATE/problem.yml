@@ -1,0 +1,21 @@
+name: مشكلة / Something does not work
+description: The setup stopped, or the server does not do what it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes: { value: "Remove passwords, tokens and private addresses from everything you paste. / احذف كلمات السر والرموز والروابط الخاصة من كل ما تلصقه." }
+  - type: input
+    id: phone
+    attributes: { label: "الهاتف وإصدار أندرويد / Phone and Android version", placeholder: "Redmi Note 13, Android 15" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: "إصدار PokRaxx / PokRaxx version", placeholder: "1.0.0" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "ماذا حدث، وفي أي خطوة؟ / What happened, and at which step?" }
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes: { label: "السجل / Log", render: text }

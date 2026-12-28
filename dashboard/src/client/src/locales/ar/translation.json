@@ -1,0 +1,165 @@
+{
+  "nav": {
+    "processes": "البرامج",
+    "localServer": "هذا السيرفر"
+  },
+  "header": {
+    "noPasswordSet": "ما فيه كلمة سر. فعّلها من الإعدادات ← الحماية"
+  },
+  "sidebar": {
+    "processes": "البرامج",
+    "notConnected": "غير متصل",
+    "connect": "اتصال",
+    "connecting": "يتصل…",
+    "connectTo": "اتصل بـ {{name}}",
+    "connectingTo": "يتصل بـ {{name}}",
+    "connectFailed": "ما قدر يتصل بهذا السيرفر. جرّب مرة ثانية.",
+    "loading": "أحمّل...",
+    "noProcesses": "ما في برامج"
+  },
+  "status": {
+    "online": "شغّال",
+    "stopped": "موقوف",
+    "errored": "متعطّل",
+    "stopping": "يوقف الحين",
+    "launching": "يشتغل الحين",
+    "unknown": "غير معروف"
+  },
+  "actions": {
+    "start": "تشغيل",
+    "restart": "إعادة تشغيل",
+    "viewLogs": "السجلات",
+    "close": "إغلاق",
+    "stop": "إيقاف"
+  },
+  "process": {
+    "name": "الاسم",
+    "status": "الحالة"
+  },
+  "common": {
+    "start": "تشغيل",
+    "stop": "إيقاف",
+    "restart": "إعادة تشغيل",
+    "delete": "حذف",
+    "logs": "السجلات"
+  },
+  "mainDashboard": {
+    "searchPlaceholder": "دوّر على برنامج بالاسم أو الرقم..."
+  },
+  "processList": {
+    "noProcessesTitle": "ما في برامج",
+    "noProcessesDesc": "تأكد إن PM2 شغّال وفيه برامج عشان تظهر هنا."
+  },
+  "statusBar": {
+    "dismiss": "إخفاء"
+  },
+  "serverSwitcher": {
+    "title": "تغيير السيرفر",
+    "local": "هذا السيرفر"
+  },
+  "errors": {
+    "failedToConnect": "ما قدرت أتصل بالسيرفر. هل PM2 شغّال؟",
+    "pm2NotInstalled": "PM2 مو مثبت على السيرفر. ثبّته بالأمر: npm install -g pm2",
+    "connectionLost": "انقطع الاتصال بالسيرفر. أحاول أرجع أتصل...",
+    "failedProcessAction": "ما ضبط الأمر «{{action}}» على البرنامج. {{error}}",
+    "failedConnectTo": "ما قدرت أتصل بـ {{name}}: {{error}}",
+    "failedRefreshProcessData": "ما قدرت أحدّث بيانات البرامج"
+  },
+  "logAnalysis": {
+    "suggestions": {
+      "title": "أسئلة مقترحة",
+      "reference": "بخصوص ردك على «{{question}}»: {{suggestion}}",
+      "generalEvidence": "أي أسطر في السجل تدعم السبب الرئيسي؟",
+      "generalChecks": "وش أفحص بعد عشان أتأكد من السبب؟",
+      "generalFix": "وش الحل الأكثر أمان، وكيف أتأكد إنه ضبط؟",
+      "portEvidence": "أي أسطر تبين المنفذ المتعارض والبرنامج؟",
+      "portChecks": "كيف أعرف مين يستخدم المنفذ؟",
+      "portFix": "وش أفضل طريقة أحل فيها تعارض المنفذ وأتأكد؟",
+      "connectionEvidence": "أي أسطر تبين هل المشكلة من الشبكة أو من قاعدة البيانات أو تسجيل الدخول؟",
+      "connectionChecks": "وش أفحص بعد في الاتصال والإعدادات؟",
+      "connectionFix": "وش أفضل خطة لإصلاح الاتصال، وكيف أتأكد؟",
+      "memoryEvidence": "أي أسطر تفسر استخدام الذاكرة أو إعادة التشغيل المتكررة؟",
+      "memoryChecks": "وش القياسات اللي تأكد إن فيه تسريب ذاكرة؟",
+      "memoryFix": "وش أفضل حل، وكيف أتأكد إن الذاكرة استقرت؟"
+    },
+    "shareWithProvider": "إرسال السجلات والمحادثة إلى {{provider}}",
+    "you": "أنت",
+    "assistant": "المساعد",
+    "responseDetails": "تفاصيل الرد",
+    "settings": "إعدادات الذكاء الاصطناعي",
+    "sharingDetails": "تفاصيل الإرسال للسحابة",
+    "setupDetails": "التثبيت وتسجيل الدخول",
+    "emptyChat": "اسأل عن هذي السجلات عشان تبدأ المحادثة.",
+    "title": "تحليل السجلات",
+    "description": "راجع آخر السجلات، واختر أداة ذكاء اصطناعي، وحلّل المشكلة.",
+    "analyze": "تحليل السجلات",
+    "provider": "الأداة",
+    "model": "النموذج",
+    "detecting": "أدوّر على الأدوات المثبتة…",
+    "noProviders": "ما في أدوات مثبتة",
+    "local": "محلي",
+    "cloud": "سحابي",
+    "unavailable": "غير متوفر",
+    "noModels": "ما في نماذج",
+    "refreshProviders": "تحديث الأدوات",
+    "providerError": "ما قدرت أدوّر على الأدوات. تأكد من السيرفر وجرّب مرة ثانية.",
+    "snapshotError": "ما قدرت أحمّل السجلات. تأكد من البرنامج أو الاتصال وجرّب مرة ثانية.",
+    "analysisError": "فشل التحليل. تأكد من تثبيت الأداة وتسجيل الدخول وجرّب مرة ثانية.",
+    "retry": "إعادة المحاولة",
+    "close": "إغلاق",
+    "cancel": "إلغاء التحليل",
+    "serverMachine": "الأدوات تشتغل على نفس جهاز السيرفر.",
+    "noProviderHelp": "ثبّت أداة مدعومة على السيرفر، وبعدها اضغط تحديث.",
+    "setupTitle": "طريقة التثبيت وتسجيل الدخول",
+    "setup": {
+      "ollama": "ثبّت Ollama وشغّله على 127.0.0.1:11434، ونزّل نموذج بالأمر ollama pull <model>، أو سجّل دخول بالأمر ollama signin للنماذج السحابية.",
+      "claude": "ثبّت Claude Code وسجّل دخول بالأمر claude auth login.",
+      "codex": "ثبّت Codex CLI وسجّل دخول بالأمر codex login.",
+      "cursor": "ثبّت Cursor Agent CLI وسجّل دخول مرة وحدة بالأمر agent login أو cursor-agent login. المتغير CURSOR_API_KEY اختياري.",
+      "copilot": "ثبّت GitHub Copilot CLI وسجّل دخول مرة وحدة بالأمر copilot login."
+    },
+    "cloudNotice": "{{provider}} يرسل هذي السجلات وسؤالك والمحادثة المحفوظة إلى خدمته السحابية. إخفاء الأسرار مو مضمون 100%، فراجع المعاينة قبل.",
+    "loadingSnapshot": "أحمّل السجلات وأخفي الأسرار…",
+    "snapshotSummary": "{{count}} سطر · قيم مخفية: {{redactions}}",
+    "snapshotScope": "آخر السجلات: لين 200 سطر عادي و200 سطر أخطاء، بدون فلاتر العارض. الترتيب: العادي ثم الأخطاء.",
+    "localSource": "برنامج على هذا السيرفر",
+    "remoteSource": "برنامج على سيرفر بعيد",
+    "restarts": "{{count}} إعادة تشغيل",
+    "truncated": "انقصّت السجلات أو النتيجة عشان الحد المسموح.",
+    "emptySnapshot": "ما في سجلات جديدة. خل البرنامج يكتب سجلات، وبعدها اختر تحليل جديد.",
+    "preview": "راجع السجلات بعد إخفاء الأسرار",
+    "retryAnalysis": "اضغط تحليل السجلات عشان تعيد المحاولة.",
+    "advisory": "نتيجة الذكاء الاصطناعي للاسترشاد فقط. تأكد من السجلات قبل ما تغيّر شي.",
+    "resultSummary": "{{count}} سطر انحلّل · قيم مخفية: {{redactions}}",
+    "cloudModel": "النموذج السحابي (اختياري)",
+    "providerDefault": "الافتراضي",
+    "modelHelp": "اكتب نموذج تدعمه الأداة، أو اتركه فاضي.",
+    "question": "السؤال (اختياري)",
+    "followup": "سؤال ثاني",
+    "questionPlaceholder": "وش تبي تعرف من السجلات؟",
+    "send": "إرسال",
+    "saving": "أحفظ الطلب…",
+    "newAnalysis": "تحليل جديد",
+    "history": "المحادثات المحفوظة",
+    "refreshHistory": "تحديث المحادثات",
+    "loadingHistory": "أحمّل المحادثات…",
+    "noHistory": "ما في محادثات محفوظة لهذا البرنامج.",
+    "historyError": "ما قدرت أحمّل المحادثات. اضغط تحديث.",
+    "loadMore": "المزيد",
+    "preferenceError": "ما قدرت أحفظ المحادثة المفتوحة في هذا المتصفح.",
+    "pollError": "ما قدرت أحدّث التحليل. أحاول أرجع أتصل لحالي، وطلباتك محفوظة.",
+    "cancelError": "ما قدرت ألغي التحليل. تأكد من الاتصال وجرّب مرة ثانية.",
+    "savedNotice": "الأسئلة والردود تنحفظ.",
+    "snapshotTitle": "السجلات المرسلة",
+    "transcript": "المحادثة",
+    "status": {
+      "running": "أحلّل السجلات…",
+      "completed": "خلص التحليل.",
+      "failed": "فشل التحليل.",
+      "cancelled": "انلغى التحليل.",
+      "interrupted": "انقطع التحليل لأن السيرفر وقف. أرسل السؤال مرة ثانية."
+    },
+    "previousRequestRunning": "الطلب اللي قبل للحين شغّال. انتظر نتيجته قبل ما ترسل سؤال ثاني.",
+    "uncertainRequest": "ما قدرت أتأكد إن الطلب انحفظ. إعادة نفس السؤال تستخدم نفس الطلب."
+  }
+}

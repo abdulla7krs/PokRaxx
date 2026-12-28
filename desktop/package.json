@@ -1,0 +1,96 @@
+{
+  "name": "pokraxx",
+  "productName": "PokRaxx",
+  "version": "1.0.0",
+  "description": "Turns a spare Android phone into a server, over the USB cable",
+  "author": {
+    "name": "Abdullah Al-Kharusi",
+    "url": "https://abdullahkrs.com"
+  },
+  "license": "AGPL-3.0-or-later",
+  "private": true,
+  "main": "out/main.js",
+  "scripts": {
+    "ui": "vite --port 5179 --strictPort",
+    "build": "node tools/build.mjs",
+    "check": "tsc --noEmit -p .",
+    "test": "node --test test/",
+    "win": "npm run dir && python3 -I setup/build.py release/win-unpacked release/PokRaxx-Setup.exe",
+    "dir": "node tools/build.mjs && electron-builder --win dir --publish never"
+  },
+  "devDependencies": {
+    "@fontsource-variable/alexandria": "^6.0.1",
+    "@fontsource/ibm-plex-sans-arabic": "^6.0.0",
+    "@types/node": "^24.19.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "build": {
+    "appId": "om.pokraxx.setup",
+    "productName": "PokRaxx",
+    "copyright": "© 2027 Abdullah Al-Kharusi, AGPL-3.0-or-later",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/icon.png",
+        "to": "icon.png"
+      },
+      {
+        "from": "resources/licences",
+        "to": "licences"
+      }
+    ],
+    "electronLanguages": [
+      "ar",
+      "en-US"
+    ],
+    "asar": true,
+    "npmRebuild": false,
+    "win": {
+      "target": [
+        {
+          "target": "dir",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "extraResources": [
+        {
+          "from": "resources/adb-win",
+          "to": "adb"
+        },
+        {
+          "from": "resources/payload",
+          "to": "payload"
+        }
+      ]
+    },
+    "compression": "store"
+  },
+  "homepage": "https://abdullahkrs.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdulla7krs/PokRaxx.git"
+  }
+}

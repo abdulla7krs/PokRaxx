@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="PokRaxx">
+  <rect width="192" height="192" rx="44" fill="#0f3d37"/>
+  <rect x="59" y="34" width="74" height="124" rx="16" fill="#0b1315" stroke="#f2e6cb" stroke-width="8"/>
+  <path d="M86 50h20" stroke="#f2e6cb" stroke-width="6" stroke-linecap="round"/>
+  <path d="M26 102h42l11-26 17 46 12-32 6 12h52" fill="none" stroke="#0f3d37" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M26 102h42l11-26 17 46 12-32 6 12h52" fill="none" stroke="#45d0e6" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

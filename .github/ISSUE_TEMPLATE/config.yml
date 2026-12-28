@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: مشكلة أمنية / A security problem
+    url: https://github.com/abdulla7krs/PokRaxx/security/advisories/new
+    about: لا يراها إلا صاحب المشروع / Only the maintainer sees it
